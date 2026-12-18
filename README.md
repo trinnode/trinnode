@@ -172,7 +172,7 @@ DeFi protocols, zero-knowledge privacy primitives, and production products with 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#2477](https://github.com/SorobanCrashLab/soroban-crashlab/issues/2477) in [SorobanCrashLab/soroban-crashlab](https://github.com/SorobanCrashLab/soroban-crashlab)
+1. 🎉 Merged PR [#157](https://github.com/NovaFest-Labs/NovaEvents/pull/157) in [NovaFest-Labs/NovaEvents](https://github.com/NovaFest-Labs/NovaEvents)
 <!--END_SECTION:activity-->
 
 ---
